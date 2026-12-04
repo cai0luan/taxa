@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rawline", "Inter", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-gov-blue: #1351B4;
+  --color-gov-blue-dark: #0C326F;
+  --color-gov-blue-soft: #E8F0FC;
+  --color-gov-navy: #071D41;
+  --color-gov-green: #168821;
+  --color-gov-green-soft: #E3F5E1;
+  --color-gov-yellow: #FFCD07;
+  --color-gov-gray: #F8F9FA;
+  --color-body: #333333;
+}
+
+html { scroll-behavior: smooth; }
+body { color: var(--color-body); background: #fff; -webkit-font-smoothing: antialiased; }
+
+:focus-visible { outline: 3px solid #C2850C; outline-offset: 2px; }
+
+/* ---------- MODO ALTO CONTRASTE ---------- */
+.hc, .hc * {
+  background-color: #000 !important;
+  background-image: none !important;
+  color: #fff !important;
+  border-color: #fff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.hc a, .hc button, .hc a *, .hc button * { color: #FFFF00 !important; }
+.hc a, .hc button[class*="underline"] { text-decoration: underline !important; }
+.hc button, .hc input, .hc select, .hc textarea { border: 1px solid #fff !important; }
+.hc [aria-pressed="true"], .hc [aria-checked="true"], .hc [aria-current="page"],
+.hc [aria-current="step"], .hc input:checked + span, .hc .hc-sel {
+  outline: 3px solid #FFFF00 !important; outline-offset: 2px;
+}
+.hc .hc-fill { background-color: #FFFF00 !important; }
+.hc svg.illus * { fill: #000 !important; stroke: #fff !important; }
+.hc :focus-visible { outline: 3px solid #00FFFF !important; }
+
+@media print {
+  body { background: #fff !important; }
+  .print-area { box-shadow: none !important; border: 1px solid #999 !important; }
+}
